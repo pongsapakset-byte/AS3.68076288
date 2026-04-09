@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>Assignment 3 - CSS Circle</title>
+    <style>
+        /* สไตล์สำหรับวงกลมวงที่ 1 [cite: 73] */
+        .spiner {
+            background-color: orangered; /* สีส้มแดง [cite: 73] */
+            height: 200px;
+            width: 200px;
+            border-radius: 50%; /* ทำให้เป็นวงกลม [cite: 73] */
+            border: 25px solid white;
+            border-top: 20px solid indigo; /* ขอบด้านบนสีม่วง [cite: 73] */
+            animation: ani 2.5s linear infinite; /* ทำให้หมุนตลอดเวลา [cite: 73] */
+            margin-bottom: 20px;
+        }
+
+        /* สไตล์สำหรับวงกลมวงที่ 2 (เปลี่ยนสีตามโจทย์) [cite: 64] */
+        .spiner2 {
+            background-color: orchid; /* เปลี่ยนเป็นสีชมพูม่วงตามภาพตัวอย่าง [cite: 64] */
+            height: 200px;
+            width: 200px;
+            border-radius: 50%;
+            border: 25px solid white;
+            border-top: 20px solid darkslategray; /* เปลี่ยนสีขอบบนให้ต่างกัน [cite: 64] */
+            animation: ani 2.5s linear infinite;
+        }
+
+        /* กำหนดการเคลื่อนไหว (Animation) [cite: 77, 80] */
+        @keyframes ani {
+            to {
+                transform: rotate(360deg); /* หมุนครบหนึ่งวงรอบ [cite: 80] */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>68076288 พงศภัค เสทิน</h1> 
+    <h2>กลุ่มเรียน: L01</h2>
+
+    <div class="spiner"></div>
+    <div class="spiner2"></div>
+
+</body>
+</html>
